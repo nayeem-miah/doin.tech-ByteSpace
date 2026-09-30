@@ -21,6 +21,8 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figma_extract import load, find, walk  # noqa: E402
 
+import utils.transport
+import utils.session
 TOKEN = os.environ["FIGMA_TOKEN"]
 FILE_KEY = os.environ.get("FIGMA_FILE_KEY", "OfiTDVmxnfjhcKcdLVtk0A")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "assets")
